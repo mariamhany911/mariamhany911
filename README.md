@@ -1,12 +1,11 @@
-
 <div align="center">
 
 # Mariam Hany
 
 ### Software Developer | Mobile & Web Development
 
-Information Systems Student at Capital University  
-Faculty of Computers and Artificial Intelligence
+👩‍💻 Information Systems Student at Capital University  
+    Faculty of Computers and Artificial Intelligence
 
 <br/>
 
@@ -15,14 +14,8 @@ Faculty of Computers and Artificial Intelligence
 
 </div>
 
-<p align="center">
-  <img
-    src="https://svg-banners.vercel.app/api?type=gradient&text1=Mobile%20%26%20Web&width=1000&height=100"
-    alt="Purple and pink gradient banner"
-  />
-</p>
-
 ---
+
 
 ## About Me
 
@@ -35,50 +28,36 @@ I'm an Information Systems student at Capital University, interested in software
 
 ---
 
-## Development Areas
+## 🚀 Development Areas
 
 ### Mobile Development
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/>
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart"/>
+  <img src="https://skillicons.dev/icons?i=flutter,dart&theme=light" />
 </p>
 
 ### Web Development
 
 <p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://skillicons.dev/icons?i=html,css,js&theme=light" />
 </p>
 
----
-
-## Programming Languages
+### Programming Languages
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://skillicons.dev/icons?i=cpp,python,java&theme=light" />
 </p>
 
-## Databases & Backend Technologies
+### Databases & Backend Technologies
 
 <p align="center">
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase"/>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP"/>
+  <img src="https://skillicons.dev/icons?i=mysql,firebase,php&theme=light" />
 </p>
 
-## Development Tools
+### Development Tools
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
-  <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white" alt="Android Studio"/>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio&theme=light" />
 </p>
 
 ---
@@ -90,6 +69,8 @@ I'm an Information Systems student at Capital University, interested in software
 - Web development fundamentals.
 - Software engineering practices and clean code.
 
+---
+
 ## Areas of Interest
 
 - Mobile Application Development
@@ -100,20 +81,29 @@ I'm an Information Systems student at Capital University, interested in software
   
 ---
 
-## GitHub Stats
+## 📊 GitHub Stats
 
 <div align="center">
 
 <img
-  height="180"
-  src="https://github-stats-extended.vercel.app/api?username=mariamhany911&show_icons=true&theme=tokyonight&hide_border=true"
-  alt="GitHub Stats"
+  src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mariamhany911&theme=tokyonight"
+  width="100%"
+  alt="GitHub Profile Summary"
 />
 
+<br/>
+
 <img
-  height="180"
   src="https://github-stats-extended.vercel.app/api/top-langs/?username=mariamhany911&layout=compact&theme=tokyonight&hide_border=true"
+  width="49%"
+  height="180"
   alt="Top Languages"
+/>
+<img
+  src="https://github-stats-extended.vercel.app/api?username=mariamhany911&show_icons=true&theme=tokyonight&hide_border=true"
+  width="49%"
+  height="180"
+  alt="GitHub Stats"
 />
 
 </div>
