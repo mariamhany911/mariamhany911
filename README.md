@@ -17,7 +17,7 @@ Faculty of Computers and Artificial Intelligence
 
 <p align="center">
   <img
-    src="https://svg-banners.vercel.app/api?type=gradient&text1=%20&width=1000&height=100"
+    src="https://svg-banners.vercel.app/api?type=gradient&text1=Mobile%20%26%20Web&width=1000&height=100"
     alt="Purple and pink gradient banner"
   />
 </p>
@@ -104,9 +104,17 @@ I'm an Information Systems student at Capital University, interested in software
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=mariamhany911&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats"/>
+<img
+  height="180"
+  src="https://github-stats-extended.vercel.app/api?username=mariamhany911&show_icons=true&theme=tokyonight&hide_border=true"
+  alt="GitHub Stats"
+/>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mariamhany911&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+<img
+  height="180"
+  src="https://github-stats-extended.vercel.app/api/top-langs/?username=mariamhany911&layout=compact&theme=tokyonight&hide_border=true"
+  alt="Top Languages"
+/>
 
 </div>
 
